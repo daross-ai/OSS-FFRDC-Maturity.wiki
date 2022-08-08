@@ -2,7 +2,7 @@ The [survey](https://daross.limesurvey.net/593425?lang=en) created was designed 
 
 The survey began with a set of TODO-inspired questions found in [The Evolution of the OSPO Study](https://linuxfoundation.org/tools/the-evolution-of-the-open-source-program-office-ospo/).  Had I not been aware of OSPOs before my literature review, I felt it was a great way to establish an awareness baseline.  I provided the TODO definition of an OSPO at the top of the survey so that survey participants would know what an OSPO was.  I next asked before reading the OSPO definition if they had ever heard one before.  Overwhelmingly survey participants had not heard of open source program offices.  The next question was one I immediately reflect on after I read the OSPO definition if my FFRDC had an OSPO.  I was unsure so I thought it would be a great question.  Again the majority of participants were also unsure.
 
-
+![](https://github.com/daross-ai/OSS-FFRDC-Maturity/blob/main/survey_images/OSS%20Presentation_v1_Page_07.jpg?raw=true)
 
 
 
@@ -14,11 +14,11 @@ The survey began with a set of TODO-inspired questions found in [The Evolution o
 
 I next decided to evaluate the baseline of the OSS experience of participants – using, creating, licensing, contributing and distributing.  I found that all participants had experience using OSS, and for the remainder of the categories, I found that the majority of participants had some experience.
 
-
+![](https://github.com/daross-ai/OSS-FFRDC-Maturity/blob/main/survey_images/OSS%20Presentation_v1_Page_08.jpg?raw=true)
 	
+![](https://github.com/daross-ai/OSS-FFRDC-Maturity/blob/main/survey_images/OSS%20Presentation_v1_Page_09.jpg?raw=true)
 
-
-
+![](https://github.com/daross-ai/OSS-FFRDC-Maturity/blob/main/survey_images/OSS%20Presentation_v1_Page_10.jpg?raw=true)
 
 
 
@@ -58,14 +58,14 @@ The following 5 question set was created to evaluate organizational transparency
 
 The results were fairly distributed across the scale, but when the Arithmetic mean was calculated all questions fell slightly below Average.
 
+![](https://github.com/daross-ai/OSS-FFRDC-Maturity/blob/main/survey_images/OSS%20Presentation_v1_Page_10.jpg?raw=true)
+
+
+![](https://github.com/daross-ai/OSS-FFRDC-Maturity/blob/main/survey_images/OSS%20Presentation_v1_Page_11.jpg?raw=true)
 
 
 
-
-
-
-
-
+![](https://github.com/daross-ai/OSS-FFRDC-Maturity/blob/main/survey_images/OSS%20Presentation_v1_Page_12.jpg?raw=true)
 
 
 
@@ -90,7 +90,7 @@ The results were fairly distributed across the scale, but when the Arithmetic me
 
 The thought the next set of questions should focus on whether at this point in the survey participants felt like they would value an OSPO and the response as can be expected was overwhelming yes.
 
-
+![](https://github.com/daross-ai/OSS-FFRDC-Maturity/blob/main/survey_images/OSS%20Presentation_v1_Page_13.jpg?raw=true)
 
 
 
@@ -112,11 +112,11 @@ The final part of the survey was to access the OSS maturity of the adoption mode
 * Engaged – The organization contributes more actively to the OSS community and is forming an OSS strategy.
 * Leading – The organization has an OSS strategy, contributes to multiple projects, and begins corporate OSS alignment.
 
+![](https://github.com/daross-ai/OSS-FFRDC-Maturity/blob/main/survey_images/OSS%20Presentation_v1_Page_14.jpg?raw=true)
 
 
 
-
-
+![](https://github.com/daross-ai/OSS-FFRDC-Maturity/blob/main/survey_images/OSS%20Presentation_v1_Page_15.jpg?raw=true)
 
 
 
