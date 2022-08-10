@@ -1,6 +1,6 @@
 Welcome to the OSS-FFRDC-Maturity wiki!
 
-[Take the FFRDC open source survey](https://daross.limesurvey.net/593425?lang=en)
+If you have worked at a FFRDC and want to share you experience I invite you to [Take the FFRDC open source survey](https://daross.limesurvey.net/593425?lang=en)
 
 Browse the Report by clicking on the different wiki pages.
 
